@@ -1,14 +1,14 @@
 {
-  "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "4.0.0",
+  "name": "humanizer-ptbr",
+  "description": "Reescreve textos em português do Brasil que soam como IA para que pareçam escritos pela pessoa, sem mudar o que dizem.",
+  "version": "1.0.0",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "gbbarcelos",
+    "url": "https://github.com/gbbarcelos"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/gbbarcelos/humanizer-ptBr",
+  "repository": "https://github.com/gbbarcelos/humanizer-ptBr",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
+  "keywords": ["escrita", "revisão", "português", "pt-br", "humanizar", "estilo"],
   "skills": ["./"]
 }

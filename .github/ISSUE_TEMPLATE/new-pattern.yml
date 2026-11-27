@@ -1,24 +1,24 @@
-name: New tell
-description: A sign of AI writing that no current pattern catches.
+name: Sinal novo
+description: Um sinal de escrita de IA em português que nenhum padrão atual pega.
 labels: ["enhancement"]
 body:
   - type: textarea
     id: before
     attributes:
-      label: Example
-      description: Real text that shows the tell. Remove anything private.
+      label: Exemplo
+      description: Um texto real que mostre o sinal. Retire qualquer dado pessoal.
     validations:
       required: true
   - type: textarea
     id: after
     attributes:
-      label: How a person would write it
+      label: Como uma pessoa escreveria
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why no current pattern covers it
-      description: Name the closest existing pattern and say why it misses this. Most new tells fit into an existing pattern.
+      label: Por que nenhum padrão atual cobre isso
+      description: Diga qual é o padrão mais próximo e por que ele não pega este caso. A maioria dos sinais novos cabe num padrão que já existe.
     validations:
       required: true
